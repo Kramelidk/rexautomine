@@ -174,7 +174,7 @@ uis.InputBegan:Connect(function(i, gp)
 end)
 
 -- UI Setup
-local window = library:Window("AutoMiner")
+local window = library:Window("YameteKudasaiWare")
 
 window:Toggle("Toggle AutoMine", false, function(bool)
 	if bool then
